@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+int main(){
+    int n50,n20,n10,n5, n2, n1, valor, valor_aux;
+    cout<<"digite o valor da conta";
+    cin>>valor;
+    valor_aux=valor;
+
+
+    n50=valor_aux/50;
+    valor_aux=valor_aux%50;
+    n20=valor_aux/20;
+    valor_aux=valor_aux%20;
+    n10=valor_aux/10;
+    valor_aux=valor_aux%10;
+    n5=valor_aux/5;
+    valor_aux=valor_aux%5;
+    n2=valor_aux/2;
+    valor_aux=valor_aux%2;
+    n1=valor_aux/1;
+
+    cout<<"Numero de notas de 50: "<<n50<<endl;
+    cout<<"20: "<<n20<<endl;
+    cout<<"10: "<<n10<<endl;
+    cout<<"5: "<<n5<<endl;
+    cout<<"2: "<<n2<<endl;
+    cout<<"1: "<<n1<<endl;
+
+    return 0;
+}

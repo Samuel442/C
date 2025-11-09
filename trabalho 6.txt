@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+int main(){
+    int za, zb, wc, wd, somaa, somab,produtoreal,produtoimag,diferencaa,diferencab;
+    cout<<"digite o valor de za e zb\n";
+    cout<<"digite o valor de wc e wb\n";
+    cin>>za>>zb>>wc>>wd;
+    somaa=za+wc;
+    somab=zb+wd;
+    diferencaa=za+wc;
+    diferencab=zb+wd;
+    produtoreal=za*wc;
+    produtoimag=zb*wd;
+    cout<<"Soma="<<somaa<<"+"<<somab<<"i"<<endl;
+    cout<<"produto="<<produtoreal<<"*"<<produtoimag<<"i"<<endl;
+    cout<<"diferenca="<<diferencaa<<"-"<<diferencab<<"i"<<endl;
+    return 0;
+}

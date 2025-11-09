@@ -1,0 +1,60 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main()
+{
+    int codest,codcarg;
+    double peskg,peston,valorimp=0,prec,valortot;
+
+    cout<<"digite o codigo de estado\n";
+    cin>>codest;
+    cout<<"peso em toneladas\n";
+    cin>>peston;
+    cout<<"codigo da carga\n";
+    cin>>codcarg;
+
+
+
+    peskg=peston*1000;
+    if (codcarg >=10 && codcarg <=20)
+    {
+            prec=100*peskg;
+    }
+    if (codcarg>=21 && codcarg <=30)
+     {
+         prec=250*peskg;
+     }
+    if (codcarg>=31 && codcarg <=40)
+    {
+        prec=340*peskg;
+    }
+
+   if  ( codest ==1)
+   {
+       valorimp=prec*0.35;
+   }
+   if  ( codest ==2)
+   {
+       valorimp=prec*0.25;
+   }
+   if  ( codest ==3)
+   {
+       valorimp=prec*0.15;
+   }
+   if  ( codest ==4)
+   {
+       valorimp=prec*0.05;
+   }
+   if  ( codest ==5)
+   {
+       valorimp=prec*0;
+   }
+    valortot=prec+valorimp;
+    cout<<fixed;
+cout<<"peso da carga do caminhao em quilos:"<<peskg<<endl;
+cout<<"valor do preco:"<<prec<<endl;
+cout<<"valor do impoosto sobre o valor da carga:"<<valorimp<<endl;
+cout<<"valor total transportado pelo caminhao:"<<valortot<<endl;
+return 0;
+}

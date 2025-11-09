@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+float x,jurosmens;
+cout<<"digite a divida do cartao de credito";
+cin>>x;
+for (int i=1;i<=36;i++)
+    x=x+(7.5/100)*x;
+cout<<"calculo da divida"<<x;
+    return 0;
+}

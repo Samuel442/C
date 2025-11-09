@@ -1,0 +1,16 @@
+#include <iostream>
+#include<math.h>
+using namespace std;
+int main(){
+    float x,y,r,argumento;
+    cout<<"digite o raio:";
+    cin>>r;
+    cout<<"digite o argumento";
+    cin>>argumento;
+
+    x=r*cos(argumento);
+    y=r*sin(argumento);
+
+    cout<<"as coordenadas cartesianas sao: ("<<x<<","<<y<<")";
+    return 0;
+}
